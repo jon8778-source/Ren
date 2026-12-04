@@ -63,6 +63,25 @@ closing beat inside the film: the one-line recap, one specific next-video
 recommendation on a code-drawn end card, and the subscribe prompt. The film
 does not end on the final explanation or the disclaimer alone.
 
+### Long-form story rules from the design competition
+
+- Package one concrete household decision before scripting. State the trigger, the
+  dollar amount or deadline, the tempting default and what the choice puts at
+  risk. Check that the title and thumbnail promise the same decision the film
+  actually resolves. Competition scores are creative feedback, not CTR evidence.
+- Keep the household character in the middle of the film, not just the setup.
+  For each option and each decision-changing result, plan a character action
+  or reaction in that beat or immediately after it. Ren explains the mechanism;
+  the household character tests the options and makes the choice on screen.
+- The payoff must show what the character gives up, delays or protects, in
+  dollars, time or risk. A cheaper quote can be a legitimate option, but it
+  cannot erase the promised dilemma without showing the remaining trade-off.
+  Write one memorable takeaway in plain language before the existing next-video CTA.
+- Keep decision-changing assumptions in the narration. Group supporting
+  assumptions into a brief, readable on-screen label on first use, without
+  burying material caveats or changing the approved disclaimer placement.
+  Read the draft aloud and cut repeated explanations, not necessary context.
+
 ## Pacing and editing
 
 Avoid long runs of similar rectangular cards or graphics. Alternate explanation

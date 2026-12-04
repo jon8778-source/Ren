@@ -9,6 +9,9 @@ items merely because files exist.
 - [ ] Outline the script on the six-beat structure (hook; situation; tension by
       ~0:45; mechanism and numbers; decision and consequence; payoff and recap)
       and apply the cut test: every scene names the decision or number it changes.
+- [ ] Before script approval, verify the title/thumbnail premise, the visible
+      cost of the decision and a one-line takeaway. Mark which caveats must be
+      spoken and which can be legible on screen.
 - [ ] Save final script and obtain explicit owner approval before synthesizing voice.
 - [ ] Inventory assets and provenance; verify Ren/supporting character continuity,
       clip durations, motion direction, missing poses and approval status.
@@ -17,6 +20,11 @@ items merely because files exist.
       with an open loop at each return, and check the variety rule (no ~20-second
       graphic-only runs; an environment change and a supporting-character beat in
       minutes 2-4).
+- [ ] Map each decision beat to a character action/reaction and the exact
+      number to show. Preview three phone-size beats before the full render:
+      opening/staging, the densest mid-film explanation, and the alternative or
+      consequence. Use a contact sheet or short motion sample for any beat
+      outside the normal pilot; retain the existing owner approval gates.
 - [ ] Produce approximately 60 seconds using the actual production workflow.
 - [ ] Check the entire pilot, mobile readability, financial accuracy, audio and cuts;
       document limits and obtain explicit owner approval before full production.
@@ -28,6 +36,12 @@ items merely because files exist.
       immediately before and after every transition; decode the whole output.
 - [ ] Verify code-drawn financial figures, qualifications and narration coverage;
       review complete audio, levels and synchronization, and disclose listening limits.
+- [ ] On the final playback, time the longest graphic-only stretch; confirm
+      the protagonist stays present through the options and decision. Spot-check
+      narration versus pictured actions and proof of both financial outcomes.
+      Compare Ren beside his desk to the approved 401(k) reference; inspect
+      character outlines and prop layering in motion, not just on stills.
+      Record failed checks with timestamps and fix before final review.
 - [ ] Generate the captions track from the approved script and check it against
       the audio.
 - [ ] Verify the hook lands in the first 5 seconds and the closing beat (recap,

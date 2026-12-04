@@ -67,6 +67,21 @@ ChatGPT files. The newly reproduced MP4 is supplied separately with this handove
   and include at least one environment change and one supporting-character
   story beat in minutes 2-4. Episode QA should count consecutive graphic
   shots and flag breaches.
+- Character-led graphics (competition follow-up): put charts beside the character,
+  into the environment or in a brief insert between a character's action and
+  reaction. A full-screen chart is a readability exception, not the default.
+  Do not string full-screen cards across separate story decisions or treat a
+  background change alone as proof that the character is still in the scene.
+  Keep the existing ~20-second graphic-only ceiling. Change the action, prop,
+  angle or location when a beat changes; avoid replaying identical compositions
+  unless something meaningful has changed on screen.
+- Match the approved 401(k) framing and warm editorial illustration: compatible
+  line weight, shading, light direction and perspective across characters and
+  rooms. Ground and scale the figure against furniture before applying any shared
+  camera zoom. Compare the actual export at phone size; the desk should sit near
+  Ren's hip, not his chest. Inspect generated motion start, middle and end for
+  folding, waving, sliding, silhouette drift or floating props. Reject broken
+  motion rather than masking it with zoom or wobble.
 - Animated story scenes (owner decision, 25 November 2026 — the standard set
   by the Christmas-shopping prototype v3): supporting-character story beats
   are produced as living scenes, not stills. Build each scene by compositing
@@ -112,6 +127,15 @@ ChatGPT files. The newly reproduced MP4 is supplied separately with this handove
   ($4 − $1) × 365 = $1,095.
 - Distinguish total spending from savings after replacement costs. Label example
   figures. Do not invent statistics, guarantees, claims or sources.
+- Give each narrated decision-critical figure a matching visual at that moment,
+  including the alternative, not just the rejected option. For like-for-like
+  comparisons reuse the units, scale and threshold. Reveal components in the
+  order spoken and visibly show the result passing or missing the threshold.
+  Example: $105k starting cash minus $66k down and $9k closing leaves $30k,
+  visibly above a $20k cash floor. Do not substitute a generic recap card for proof.
+- Choose the smallest visual that explains the point: a threshold bar for a
+  limit, progress bar for a goal, or checklist for actions. Use bold, high-contrast
+  mobile type. Animate a reveal or highlight, not an incorrect interim equation.
 - Follow existing research and script review gates for new episodes. Approval
   of this one-minute style reference does not approve a full episode.
 
